@@ -695,6 +695,7 @@
 
         const PRIMARY_TIDE_STATION = "8726520"; // St. Pete (for the Regional Overview chart)
         const ALL_TIDE_STATIONS = ['8726520', '8726724', '8726384']; // St. Pete, Clearwater Beach, Port Manatee
+        const TELEMETRY_SETTLE_DELAY_MS = 1500;
 
         let currentTideState = "Syncing";
         
@@ -707,6 +708,15 @@
                 '8726384': '--'  // Port Manatee
             } 
         };
+
+        let telemetryReady = {
+            tide: false,
+            waterTemp: false,
+            weather: false,
+            rainfall: false,
+            settleTimerFired: false
+        };
+        let settleTimerId = null;
 
         const locationStations = {
             'gandy': '8726520',
@@ -735,6 +745,31 @@
 
         function parseNoaaTimeMs(tsStr) {
             return new Date(tsStr.replace(/-/g, "/")).getTime();
+        }
+
+        function areCoreFeedsSettled() {
+            const coreLoaded = telemetryReady.tide && telemetryReady.waterTemp && telemetryReady.weather;
+            const allLoaded = coreLoaded && telemetryReady.rainfall;
+            return allLoaded || telemetryReady.settleTimerFired;
+        }
+
+        function scheduleForecastRender(forceImmediate = false) {
+            if (forceImmediate || areCoreFeedsSettled()) {
+                if (settleTimerId) {
+                    clearTimeout(settleTimerId);
+                    settleTimerId = null;
+                }
+                runForecastingEngine();
+                return;
+            }
+
+            if (!settleTimerId) {
+                settleTimerId = setTimeout(() => {
+                    telemetryReady.settleTimerFired = true;
+                    settleTimerId = null;
+                    runForecastingEngine();
+                }, TELEMETRY_SETTLE_DELAY_MS);
+            }
         }
 
         function getDielCycle(targetTimeMs) {
@@ -800,13 +835,16 @@
                 if (gaugeBadge) { gaugeBadge.textContent = runoff.label; gaugeBadge.style.backgroundColor = runoff.color; }
                 if (gaugeDesc)  gaugeDesc.textContent = `/ ${runoff.desc}`;
 
-                runForecastingEngine();
+                telemetryReady.rainfall = true;
+                scheduleForecastRender();
 
             } catch (err) {
                 console.error("NWS rainfall fetch failed:", err);
                 if (rainEl)     rainEl.textContent = `--"`;
                 if (gaugeBadge) { gaugeBadge.textContent = "Data Unavailable"; gaugeBadge.style.backgroundColor = "var(--text-muted)"; }
                 if (gaugeDesc)  gaugeDesc.textContent = "/ Rainfall source offline.";
+                telemetryReady.rainfall = true;
+                scheduleForecastRender();
             }
         }
 
@@ -854,21 +892,25 @@
 
         async function fetchWaterTemps() {
             const stations = ['8726520', '8726724', '8726384'];
-            for (const station of stations) {
-                try {
-                    const url = `https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?date=latest&station=${station}&product=water_temperature&datum=MLLW&time_zone=lst_ldt&units=english&application=Pinellas_Forecaster&format=json`;
-                    const response = await fetch(url);
-                    if (response.ok) {
-                        const data = await response.json();
-                        if (data.data && data.data.length > 0) {
-                            telemetryCache.waterTemp[station] = parseFloat(data.data[0].v).toFixed(1);
+            await Promise.all(
+                stations.map(async station => {
+                    try {
+                        const url = `https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?date=latest&station=${station}&product=water_temperature&datum=MLLW&time_zone=lst_ldt&units=english&application=Pinellas_Forecaster&format=json`;
+                        const response = await fetch(url);
+                        if (response.ok) {
+                            const data = await response.json();
+                            if (data.data && data.data.length > 0) {
+                                telemetryCache.waterTemp[station] = parseFloat(data.data[0].v).toFixed(1);
+                            }
                         }
+                    } catch (error) {
+                        console.error(`Error loading water temperature for station ${station}:`, error);
                     }
-                } catch (error) {
-                    console.error(`Error loading water temperature for station ${station}:`, error);
-                }
-            }
+                })
+            );
             updateAllWaterTemps();
+            telemetryReady.waterTemp = true;
+            scheduleForecastRender();
         }
 
         function updateAllWaterTemps() {
@@ -1060,23 +1102,20 @@
                 const dd = String(startDay.getDate()).padStart(2, '0');
                 const beginDateStr = `${yyyy}${mm}${dd}`;
 
-                // Load primary St. Pete tide predictions first so chart and scores render promptly
-                try {
-                    const primaryBundle = await fetchSingleStationTideBundle(PRIMARY_TIDE_STATION, beginDateStr);
-                    cachedTideByStation[PRIMARY_TIDE_STATION] = primaryBundle.predictions;
-                    cachedHiLoByStation[PRIMARY_TIDE_STATION] = primaryBundle.hilo;
-                    if (renderPrimaryTideChartFromCache()) {
-                        runForecastingEngine();
-                        updateTimestamp();
-                    }
-                } catch (primaryErr) {
-                    console.error("Error loading primary St. Pete tide dataset:", primaryErr);
-                }
-
-                // Fetch secondary stations (Clearwater Beach & Port Manatee) for local spot tide metrics
                 const secondaryStations = ALL_TIDE_STATIONS.filter(st => st !== PRIMARY_TIDE_STATION);
-                await Promise.all(
-                    secondaryStations.map(async st => {
+
+                await Promise.all([
+                    (async () => {
+                        try {
+                            const primaryBundle = await fetchSingleStationTideBundle(PRIMARY_TIDE_STATION, beginDateStr);
+                            cachedTideByStation[PRIMARY_TIDE_STATION] = primaryBundle.predictions;
+                            cachedHiLoByStation[PRIMARY_TIDE_STATION] = primaryBundle.hilo;
+                            renderPrimaryTideChartFromCache();
+                        } catch (primaryErr) {
+                            console.error("Error loading primary St. Pete tide dataset:", primaryErr);
+                        }
+                    })(),
+                    ...secondaryStations.map(async st => {
                         try {
                             const bundle = await fetchSingleStationTideBundle(st, beginDateStr);
                             cachedTideByStation[st] = bundle.predictions;
@@ -1085,13 +1124,16 @@
                             console.error(`Error loading tide dataset for station ${st}:`, err);
                         }
                     })
-                );
+                ]);
 
-                runForecastingEngine();
+                telemetryReady.tide = true;
                 updateTimestamp();
+                scheduleForecastRender();
 
             } catch (error) {
                 console.error("Error loading tide dataset:", error);
+                telemetryReady.tide = true;
+                scheduleForecastRender();
             }
         }
 
@@ -1256,12 +1298,14 @@
                     renderWindTimeline(forecastData.properties.periods);
                     renderCloudTimeline(forecastData.properties.periods);
                     renderForecastPills(); 
-                    runForecastingEngine();
+                    telemetryReady.weather = true;
                     updateTimestamp();
+                    scheduleForecastRender();
+                    return;
                 }
             } catch (err) { console.error("Forecast failed:", err); }
-
-            
+            telemetryReady.weather = true;
+            scheduleForecastRender();
         }
 
         function renderForecastPills() {
@@ -1295,7 +1339,7 @@
                     document.querySelectorAll('.forecast-pill').forEach(p => p.classList.remove('active-forecast'));
                     pill.classList.add('active-forecast');
                     
-                    runForecastingEngine();
+                    scheduleForecastRender(true);
                 };
 
                 container.appendChild(pill);
