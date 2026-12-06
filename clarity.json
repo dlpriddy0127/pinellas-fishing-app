@@ -1,21 +1,17 @@
 {
- "updated_utc": "2026-12-05T18:14:25Z",
- "as_of_utc": "2026-12-05T18:00:00Z",
+ "updated_utc": "2026-12-06T00:12:52Z",
+ "as_of_utc": "2026-12-06T00:00:00Z",
  "model_version": "0.1",
  "status": "PROVISIONAL: thresholds and class cut-offs are uncalibrated against fishing-spot observations",
  "data": {
   "buoy_ok": true,
-  "buoy_latest_utc": "2026-12-05T17:00:00Z",
+  "buoy_latest_utc": "2026-12-05T23:00:00Z",
   "weather_ok": true,
   "satellite_ok": false,
   "satellite_latest": null,
   "marine_forecast_ok": true,
-  "errors": [
-   "satellite nesdisVHNkd490Daily_Lon0360: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily_Lon0360/index.c... failed: <urlopen error [Errno 101] Network is unreachable>",
-   "satellite nesdisVHNkd490Daily: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily/index.csv... failed: HTTP Error 404: ",
-   "satellite noaacwNPPVIIRSkd490Daily: https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPVIIRSkd490Daily.csv?kd_490[(... failed: HTTP Error 404: Not Found"
-  ],
-  "satellite_source": null
+  "errors": [],
+  "satellite_source": "nesdisVHNkd490Daily_Lon0360"
  },
  "sites": {
   "gandy": {
@@ -39,7 +35,7 @@
    "class_index": 2,
    "confidence": "low",
    "tags": [
-    "Tide: falling"
+    "Tide: rising"
    ],
    "why": [
     "Typical for Fair this time of year"
@@ -55,14 +51,14 @@
    "class_index": 2,
    "confidence": "low",
    "tags": [
-    "Tide: falling"
+    "Tide: rising"
    ],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.07)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.09)"
    ],
    "trend_24h": "improving",
-   "kd490": 0.784,
+   "kd490": 0.801,
    "stirring_percentile": 34
   },
   "desotogulf": {
@@ -73,11 +69,10 @@
    "confidence": "low",
    "tags": [],
    "why": [
-    "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.05)"
+    "Typical for Murky this time of year"
    ],
-   "trend_24h": "improving",
-   "kd490": 0.906,
+   "trend_24h": "holding",
+   "kd490": 0.92,
    "stirring_percentile": 34
   },
   "desotobay": {
@@ -88,11 +83,10 @@
    "confidence": "low",
    "tags": [],
    "why": [
-    "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.05)"
+    "Typical for Murky this time of year"
    ],
-   "trend_24h": "improving",
-   "kd490": 0.906,
+   "trend_24h": "holding",
+   "kd490": 0.92,
    "stirring_percentile": 34
   },
   "desotobeach": {
@@ -106,7 +100,7 @@
     "Typical for Murky this time of year"
    ],
    "trend_24h": "holding",
-   "kd490": 1.046,
+   "kd490": 1.047,
    "stirring_percentile": 34
   },
   "desotoflats": {
@@ -118,10 +112,10 @@
    "tags": [],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.06)"
+    "Recent waves/wind/rain push it clearer (log Kd -0.05)"
    ],
    "trend_24h": "holding",
-   "kd490": 0.706,
+   "kd490": 0.709,
    "stirring_percentile": 34
   },
   "honeymoon": {
@@ -133,10 +127,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.38)"
+    "Recent waves/wind/rain push it clearer (log Kd -0.37)"
    ],
-   "trend_24h": "improving",
-   "kd490": 0.769,
+   "trend_24h": "holding",
+   "kd490": 0.773,
    "stirring_percentile": 34
   },
   "honeymoonbay": {
@@ -148,10 +142,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.38)"
+    "Recent waves/wind/rain push it clearer (log Kd -0.37)"
    ],
-   "trend_24h": "improving",
-   "kd490": 0.769,
+   "trend_24h": "holding",
+   "kd490": 0.773,
    "stirring_percentile": 34
   },
   "honeymoonsouth": {
@@ -163,10 +157,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.38)"
+    "Recent waves/wind/rain push it clearer (log Kd -0.37)"
    ],
-   "trend_24h": "improving",
-   "kd490": 0.769,
+   "trend_24h": "holding",
+   "kd490": 0.773,
    "stirring_percentile": 34
   }
  }
