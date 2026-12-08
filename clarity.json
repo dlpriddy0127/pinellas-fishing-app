@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-07T13:45:08Z",
- "as_of_utc": "2026-12-07T13:00:00Z",
+ "updated_utc": "2026-12-08T04:27:59Z",
+ "as_of_utc": "2026-12-08T04:00:00Z",
  "model_version": "0.1",
  "status": "PROVISIONAL: thresholds and class cut-offs are uncalibrated against fishing-spot observations",
  "data": {
   "buoy_ok": true,
-  "buoy_latest_utc": "2026-12-07T13:00:00Z",
+  "buoy_latest_utc": "2026-12-08T04:00:00Z",
   "weather_ok": true,
   "satellite_ok": false,
   "satellite_latest": null,
@@ -35,7 +35,7 @@
    "class_index": 2,
    "confidence": "low",
    "tags": [
-    "Tide: rising"
+    "Tide: falling"
    ],
    "why": [
     "Typical for Fair this time of year"
@@ -51,14 +51,14 @@
    "class_index": 2,
    "confidence": "low",
    "tags": [
-    "Tide: rising"
+    "Tide: falling"
    ],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.13)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.11)"
    ],
    "trend_24h": "holding",
-   "kd490": 0.836,
+   "kd490": 0.82,
    "stirring_percentile": 33
   },
   "desotogulf": {
@@ -71,8 +71,8 @@
    "why": [
     "Typical for Murky this time of year"
    ],
-   "trend_24h": "improving",
-   "kd490": 0.953,
+   "trend_24h": "holding",
+   "kd490": 0.966,
    "stirring_percentile": 33
   },
   "desotobay": {
@@ -85,8 +85,8 @@
    "why": [
     "Typical for Murky this time of year"
    ],
-   "trend_24h": "improving",
-   "kd490": 0.953,
+   "trend_24h": "holding",
+   "kd490": 0.966,
    "stirring_percentile": 33
   },
   "desotobeach": {
@@ -100,7 +100,7 @@
     "Typical for Murky this time of year"
    ],
    "trend_24h": "holding",
-   "kd490": 1.054,
+   "kd490": 1.057,
    "stirring_percentile": 33
   },
   "desotoflats": {
@@ -111,11 +111,10 @@
    "confidence": "low",
    "tags": [],
    "why": [
-    "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.05)"
+    "Typical for Fair this time of year"
    ],
    "trend_24h": "holding",
-   "kd490": 0.708,
+   "kd490": 0.721,
    "stirring_percentile": 33
   },
   "honeymoon": {
@@ -127,10 +126,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.33)"
+    "Recent waves/wind/rain push it clearer (log Kd -0.27)"
    ],
    "trend_24h": "holding",
-   "kd490": 0.811,
+   "kd490": 0.859,
    "stirring_percentile": 33
   },
   "honeymoonbay": {
@@ -142,10 +141,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.33)"
+    "Recent waves/wind/rain push it clearer (log Kd -0.27)"
    ],
    "trend_24h": "holding",
-   "kd490": 0.811,
+   "kd490": 0.859,
    "stirring_percentile": 33
   },
   "honeymoonsouth": {
@@ -157,10 +156,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.33)"
+    "Recent waves/wind/rain push it clearer (log Kd -0.27)"
    ],
    "trend_24h": "holding",
-   "kd490": 0.811,
+   "kd490": 0.859,
    "stirring_percentile": 33
   }
  }
