@@ -1,21 +1,17 @@
 {
- "updated_utc": "2026-12-16T08:47:43Z",
- "as_of_utc": "2026-12-16T08:00:00Z",
+ "updated_utc": "2026-12-16T19:30:15Z",
+ "as_of_utc": "2026-12-16T19:00:00Z",
  "model_version": "0.1",
  "status": "PROVISIONAL: thresholds and class cut-offs are uncalibrated against fishing-spot observations",
  "data": {
   "buoy_ok": true,
-  "buoy_latest_utc": "2026-12-16T08:00:00Z",
+  "buoy_latest_utc": "2026-12-16T19:00:00Z",
   "weather_ok": true,
   "satellite_ok": false,
   "satellite_latest": null,
   "marine_forecast_ok": true,
-  "errors": [
-   "satellite nesdisVHNkd490Daily_Lon0360: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily_Lon0360/index.c... failed: <urlopen error [Errno 101] Network is unreachable>",
-   "satellite nesdisVHNkd490Daily: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily/index.csv... failed: <urlopen error [Errno 101] Network is unreachable>",
-   "satellite noaacwNPPVIIRSkd490Daily: https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPVIIRSkd490Daily.csv?kd_490[(... failed: HTTP Error 404: Not Found"
-  ],
-  "satellite_source": null
+  "errors": [],
+  "satellite_source": "nesdisVHNkd490Daily_Lon0360"
  },
  "sites": {
   "gandy": {
@@ -45,7 +41,7 @@
     "Typical for Fair this time of year"
    ],
    "trend_24h": "holding",
-   "kd490": 0.69,
+   "kd490": 0.689,
    "stirring_percentile": 97
   },
   "johnspass": {
@@ -60,11 +56,11 @@
    ],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +1.03)",
+    "Recent waves/wind/rain push it murkier (log Kd +1.00)",
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "improving",
-   "kd490": 2.077,
+   "kd490": 2.001,
    "stirring_percentile": 97
   },
   "desotogulf": {
@@ -82,7 +78,7 @@
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "improving",
-   "kd490": 1.876,
+   "kd490": 1.869,
    "stirring_percentile": 97
   },
   "desotobay": {
@@ -97,7 +93,7 @@
     "Recent waves/wind/rain push it murkier (log Kd +0.64)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.876,
+   "kd490": 1.869,
    "stirring_percentile": 97
   },
   "desotobeach": {
@@ -114,7 +110,7 @@
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "holding",
-   "kd490": 1.093,
+   "kd490": 1.095,
    "stirring_percentile": 97
   },
   "desotoflats": {
@@ -128,8 +124,8 @@
     "Typical for Fair this time of year",
     "Recent waves/wind/rain push it murkier (log Kd +0.44)"
    ],
-   "trend_24h": "holding",
-   "kd490": 1.159,
+   "trend_24h": "improving",
+   "kd490": 1.163,
    "stirring_percentile": 97
   },
   "honeymoon": {
@@ -147,7 +143,7 @@
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "improving",
-   "kd490": 1.55,
+   "kd490": 1.563,
    "stirring_percentile": 97
   },
   "honeymoonbay": {
@@ -162,7 +158,7 @@
     "Recent waves/wind/rain push it murkier (log Kd +0.31)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.55,
+   "kd490": 1.563,
    "stirring_percentile": 97
   },
   "honeymoonsouth": {
@@ -180,7 +176,7 @@
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "improving",
-   "kd490": 1.55,
+   "kd490": 1.563,
    "stirring_percentile": 97
   }
  }
