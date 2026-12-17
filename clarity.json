@@ -1,17 +1,21 @@
 {
- "updated_utc": "2026-12-16T19:30:15Z",
- "as_of_utc": "2026-12-16T19:00:00Z",
+ "updated_utc": "2026-12-17T01:49:47Z",
+ "as_of_utc": "2026-12-17T01:00:00Z",
  "model_version": "0.1",
  "status": "PROVISIONAL: thresholds and class cut-offs are uncalibrated against fishing-spot observations",
  "data": {
   "buoy_ok": true,
-  "buoy_latest_utc": "2026-12-16T19:00:00Z",
+  "buoy_latest_utc": "2026-12-17T01:00:00Z",
   "weather_ok": true,
   "satellite_ok": false,
   "satellite_latest": null,
   "marine_forecast_ok": true,
-  "errors": [],
-  "satellite_source": "nesdisVHNkd490Daily_Lon0360"
+  "errors": [
+   "satellite nesdisVHNkd490Daily_Lon0360: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily_Lon0360/index.c... failed: HTTP Error 403: ",
+   "satellite nesdisVHNkd490Daily: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily/index.csv... failed: HTTP Error 403: ",
+   "satellite noaacwNPPVIIRSkd490Daily: https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPVIIRSkd490Daily.csv?kd_490[(... failed: HTTP Error 404: Not Found"
+  ],
+  "satellite_source": null
  },
  "sites": {
   "gandy": {
@@ -35,7 +39,7 @@
    "class_index": 2,
    "confidence": "low",
    "tags": [
-    "Tide: rising"
+    "Tide: falling"
    ],
    "why": [
     "Typical for Fair this time of year"
@@ -52,15 +56,15 @@
    "confidence": "medium",
    "tags": [
     "Storm aftermath",
-    "Tide: rising"
+    "Tide: falling"
    ],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +1.00)",
+    "Recent waves/wind/rain push it murkier (log Kd +0.93)",
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "improving",
-   "kd490": 2.001,
+   "kd490": 1.876,
    "stirring_percentile": 97
   },
   "desotogulf": {
@@ -74,11 +78,11 @@
    ],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.64)",
+    "Recent waves/wind/rain push it murkier (log Kd +0.58)",
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "improving",
-   "kd490": 1.869,
+   "kd490": 1.775,
    "stirring_percentile": 97
   },
   "desotobay": {
@@ -90,10 +94,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.64)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.58)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.869,
+   "kd490": 1.775,
    "stirring_percentile": 97
   },
   "desotobeach": {
@@ -110,7 +114,7 @@
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "holding",
-   "kd490": 1.095,
+   "kd490": 1.096,
    "stirring_percentile": 97
   },
   "desotoflats": {
@@ -122,10 +126,10 @@
    "tags": [],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.44)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.41)"
    ],
-   "trend_24h": "improving",
-   "kd490": 1.163,
+   "trend_24h": "holding",
+   "kd490": 1.126,
    "stirring_percentile": 97
   },
   "honeymoon": {
@@ -139,11 +143,11 @@
    ],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.31)",
+    "Recent waves/wind/rain push it murkier (log Kd +0.27)",
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
-   "trend_24h": "improving",
-   "kd490": 1.563,
+   "trend_24h": "holding",
+   "kd490": 1.496,
    "stirring_percentile": 97
   },
   "honeymoonbay": {
@@ -155,10 +159,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.31)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.27)"
    ],
-   "trend_24h": "improving",
-   "kd490": 1.563,
+   "trend_24h": "holding",
+   "kd490": 1.496,
    "stirring_percentile": 97
   },
   "honeymoonsouth": {
@@ -172,11 +176,11 @@
    ],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.31)",
+    "Recent waves/wind/rain push it murkier (log Kd +0.27)",
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
-   "trend_24h": "improving",
-   "kd490": 1.563,
+   "trend_24h": "holding",
+   "kd490": 1.496,
    "stirring_percentile": 97
   }
  }
