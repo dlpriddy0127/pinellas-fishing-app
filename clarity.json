@@ -1,19 +1,29 @@
 {
- "updated_utc": "2026-12-21T10:50:28Z",
- "as_of_utc": "2026-12-21T10:00:00Z",
+ "updated_utc": "2026-12-21T21:22:54Z",
+ "as_of_utc": "2026-12-21T21:00:00Z",
  "model_version": "0.1",
  "status": "PROVISIONAL: thresholds and class cut-offs are uncalibrated against fishing-spot observations",
  "data": {
   "buoy_ok": true,
-  "buoy_latest_utc": "2026-12-21T10:00:00Z",
-  "weather_ok": true,
+  "buoy_latest_utc": "2026-12-21T20:00:00Z",
+  "weather_ok": false,
   "satellite_ok": false,
   "satellite_latest": null,
   "marine_forecast_ok": true,
   "errors": [
-   "satellite nesdisVHNkd490Daily_Lon0360: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily_Lon0360/index.c... failed: HTTP Error 403: ",
-   "satellite nesdisVHNkd490Daily: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily/index.csv... failed: HTTP Error 403: ",
-   "satellite noaacwNPPVIIRSkd490Daily: https://coastwatch.noaa.gov/erddap/info/noaacwNPPVIIRSkd490Daily/index.csv... failed: HTTP Error 404: Not Found"
+   "weather gandy: https://api.open-meteo.com/v1/forecast?latitude=27.8764&longitude=-82.5923&hourl... failed: HTTP Error 429: Too Many Requests",
+   "weather johns_pass: https://api.open-meteo.com/v1/forecast?latitude=27.7854&longitude=-82.7819&hourl... failed: HTTP Error 429: Too Many Requests",
+   "weather desoto_gulf_pier: https://api.open-meteo.com/v1/forecast?latitude=27.6138&longitude=-82.7372&hourl... failed: HTTP Error 429: Too Many Requests",
+   "weather skyway_pier: https://api.open-meteo.com/v1/forecast?latitude=27.6055&longitude=-82.6508&hourl... failed: HTTP Error 429: Too Many Requests",
+   "weather desoto_north_beach: https://api.open-meteo.com/v1/forecast?latitude=27.6378&longitude=-82.74&hourly=... failed: HTTP Error 429: Too Many Requests",
+   "weather desoto_east_flats: https://api.open-meteo.com/v1/forecast?latitude=27.635354&longitude=-82.69843&ho... failed: HTTP Error 429: Too Many Requests",
+   "weather desoto_bay_pier: https://api.open-meteo.com/v1/forecast?latitude=27.615&longitude=-82.726&hourly=... failed: HTTP Error 429: Too Many Requests",
+   "weather honeymoon_north: https://api.open-meteo.com/v1/forecast?latitude=28.068421&longitude=-82.835348&h... failed: HTTP Error 429: Too Many Requests",
+   "weather honeymoon_bay_flats: https://api.open-meteo.com/v1/forecast?latitude=28.058&longitude=-82.818&hourly=... failed: HTTP Error 429: Too Many Requests",
+   "weather honeymoon_south: https://api.open-meteo.com/v1/forecast?latitude=28.053123&longitude=-82.816899&h... failed: HTTP Error 429: Too Many Requests",
+   "satellite nesdisVHNkd490Daily_Lon0360: https://coastwatch.pfeg.noaa.gov/erddap/griddap/nesdisVHNkd490Daily_Lon0360.csv?... failed: The read operation timed out",
+   "satellite nesdisVHNkd490Daily: https://coastwatch.pfeg.noaa.gov/erddap/griddap/nesdisVHNkd490Daily.csv?kd_490[(... failed: The read operation timed out",
+   "satellite noaacwNPPVIIRSkd490Daily: https://coastwatch.noaa.gov/erddap/info/noaacwNPPVIIRSkd490Daily/index.csv... failed: The read operation timed out"
   ],
   "satellite_source": null
  },
@@ -29,8 +39,8 @@
     "Typical for Muddy this time of year"
    ],
    "trend_24h": "holding",
-   "kd490": 1.309,
-   "stirring_percentile": 75
+   "kd490": 1.308,
+   "stirring_percentile": 67
   },
   "skyway": {
    "site_id": "skyway_pier",
@@ -46,24 +56,23 @@
    ],
    "trend_24h": "holding",
    "kd490": 0.684,
-   "stirring_percentile": 75
+   "stirring_percentile": 67
   },
   "johnspass": {
    "site_id": "johns_pass",
    "name": "John's Pass",
-   "class": "Murky",
-   "class_index": 1,
+   "class": "Fair",
+   "class_index": 2,
    "confidence": "low",
    "tags": [
     "Tide: rising"
    ],
    "why": [
-    "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.23)"
+    "Typical for Fair this time of year"
    ],
    "trend_24h": "improving",
-   "kd490": 0.932,
-   "stirring_percentile": 75
+   "kd490": 0.755,
+   "stirring_percentile": 67
   },
   "desotogulf": {
    "site_id": "desoto_gulf_pier",
@@ -74,11 +83,11 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.13)"
+    "Recent waves/wind/rain push it clearer (log Kd -0.08)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.144,
-   "stirring_percentile": 75
+   "kd490": 0.925,
+   "stirring_percentile": 67
   },
   "desotobay": {
    "site_id": "desoto_bay_pier",
@@ -89,11 +98,11 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.13)"
+    "Recent waves/wind/rain push it clearer (log Kd -0.08)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.144,
-   "stirring_percentile": 75
+   "kd490": 0.925,
+   "stirring_percentile": 67
   },
   "desotobeach": {
    "site_id": "desoto_north_beach",
@@ -106,8 +115,8 @@
     "Typical for Murky this time of year"
    ],
    "trend_24h": "holding",
-   "kd490": 1.11,
-   "stirring_percentile": 75
+   "kd490": 1.112,
+   "stirring_percentile": 67
   },
   "desotoflats": {
    "site_id": "desoto_east_flats",
@@ -117,57 +126,56 @@
    "confidence": "low",
    "tags": [],
    "why": [
-    "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.15)"
+    "Typical for Fair this time of year"
    ],
-   "trend_24h": "improving",
-   "kd490": 0.869,
-   "stirring_percentile": 75
+   "trend_24h": "holding",
+   "kd490": 0.72,
+   "stirring_percentile": 67
   },
   "honeymoon": {
    "site_id": "honeymoon_north",
    "name": "Honeymoon Island north beach",
-   "class": "Murky",
-   "class_index": 1,
+   "class": "Fair",
+   "class_index": 2,
    "confidence": "low",
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.10)"
+    "Recent waves/wind/rain push it clearer (log Kd -0.54)"
    ],
-   "trend_24h": "improving",
-   "kd490": 1.041,
-   "stirring_percentile": 75
+   "trend_24h": "holding",
+   "kd490": 0.668,
+   "stirring_percentile": 67
   },
   "honeymoonbay": {
    "site_id": "honeymoon_bay_flats",
    "name": "Honeymoon Island bay flats",
-   "class": "Murky",
-   "class_index": 1,
+   "class": "Fair",
+   "class_index": 2,
    "confidence": "low",
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.10)"
+    "Recent waves/wind/rain push it clearer (log Kd -0.54)"
    ],
-   "trend_24h": "improving",
-   "kd490": 1.041,
-   "stirring_percentile": 75
+   "trend_24h": "holding",
+   "kd490": 0.668,
+   "stirring_percentile": 67
   },
   "honeymoonsouth": {
    "site_id": "honeymoon_south",
    "name": "Honeymoon Island south side",
-   "class": "Murky",
-   "class_index": 1,
+   "class": "Fair",
+   "class_index": 2,
    "confidence": "low",
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it clearer (log Kd -0.10)"
+    "Recent waves/wind/rain push it clearer (log Kd -0.54)"
    ],
-   "trend_24h": "improving",
-   "kd490": 1.041,
-   "stirring_percentile": 75
+   "trend_24h": "holding",
+   "kd490": 0.668,
+   "stirring_percentile": 67
   }
  }
 }
