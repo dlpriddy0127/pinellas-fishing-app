@@ -1,17 +1,21 @@
 {
- "updated_utc": "2026-12-25T18:49:55Z",
- "as_of_utc": "2026-12-25T18:00:00Z",
+ "updated_utc": "2026-12-26T01:18:27Z",
+ "as_of_utc": "2026-12-26T01:00:00Z",
  "model_version": "0.1",
  "status": "PROVISIONAL: thresholds and class cut-offs are uncalibrated against fishing-spot observations",
  "data": {
   "buoy_ok": true,
-  "buoy_latest_utc": "2026-12-25T18:00:00Z",
+  "buoy_latest_utc": "2026-12-26T00:00:00Z",
   "weather_ok": true,
   "satellite_ok": false,
   "satellite_latest": null,
   "marine_forecast_ok": true,
-  "errors": [],
-  "satellite_source": "nesdisVHNkd490Daily_Lon0360"
+  "errors": [
+   "satellite nesdisVHNkd490Daily_Lon0360: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily_Lon0360/index.c... failed: HTTP Error 403: ",
+   "satellite nesdisVHNkd490Daily: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily/index.csv... failed: HTTP Error 403: ",
+   "satellite noaacwNPPVIIRSkd490Daily: https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPVIIRSkd490Daily.csv?kd_490[(... failed: HTTP Error 404: Not Found"
+  ],
+  "satellite_source": null
  },
  "sites": {
   "gandy": {
@@ -56,11 +60,11 @@
    ],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.87)",
+    "Recent waves/wind/rain push it murkier (log Kd +0.85)",
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "improving",
-   "kd490": 1.759,
+   "kd490": 1.721,
    "stirring_percentile": 97
   },
   "desotogulf": {
@@ -74,11 +78,11 @@
    ],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.66)",
+    "Recent waves/wind/rain push it murkier (log Kd +0.62)",
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "improving",
-   "kd490": 1.967,
+   "kd490": 1.903,
    "stirring_percentile": 97
   },
   "desotobay": {
@@ -90,10 +94,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.66)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.62)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.967,
+   "kd490": 1.903,
    "stirring_percentile": 97
   },
   "desotobeach": {
@@ -110,7 +114,7 @@
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "holding",
-   "kd490": 1.125,
+   "kd490": 1.126,
    "stirring_percentile": 97
   },
   "desotoflats": {
@@ -122,10 +126,10 @@
    "tags": [],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.42)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.40)"
    ],
-   "trend_24h": "improving",
-   "kd490": 1.139,
+   "trend_24h": "holding",
+   "kd490": 1.111,
    "stirring_percentile": 97
   },
   "honeymoon": {
@@ -139,11 +143,11 @@
    ],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.36)",
+    "Recent waves/wind/rain push it murkier (log Kd +0.29)",
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "improving",
-   "kd490": 1.662,
+   "kd490": 1.548,
    "stirring_percentile": 97
   },
   "honeymoonbay": {
@@ -155,10 +159,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.36)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.29)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.662,
+   "kd490": 1.548,
    "stirring_percentile": 97
   },
   "honeymoonsouth": {
@@ -172,11 +176,11 @@
    ],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.36)",
+    "Recent waves/wind/rain push it murkier (log Kd +0.29)",
     "Storm rule: wave stirring is in the top 3% of the 3-year record -> Muddy"
    ],
    "trend_24h": "improving",
-   "kd490": 1.662,
+   "kd490": 1.548,
    "stirring_percentile": 97
   }
  }
