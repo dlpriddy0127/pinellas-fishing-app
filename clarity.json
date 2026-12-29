@@ -1,17 +1,21 @@
 {
- "updated_utc": "2026-12-28T22:38:59Z",
- "as_of_utc": "2026-12-28T22:00:00Z",
+ "updated_utc": "2026-12-29T07:27:04Z",
+ "as_of_utc": "2026-12-29T07:00:00Z",
  "model_version": "0.1",
  "status": "PROVISIONAL: thresholds and class cut-offs are uncalibrated against fishing-spot observations",
  "data": {
   "buoy_ok": true,
-  "buoy_latest_utc": "2026-12-28T22:00:00Z",
+  "buoy_latest_utc": "2026-12-29T06:00:00Z",
   "weather_ok": true,
   "satellite_ok": false,
   "satellite_latest": null,
   "marine_forecast_ok": true,
-  "errors": [],
-  "satellite_source": "nesdisVHNkd490Daily_Lon0360"
+  "errors": [
+   "satellite nesdisVHNkd490Daily_Lon0360: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily_Lon0360/index.c... failed: <urlopen error _ssl.c:1001: The handshake operation timed out>",
+   "satellite nesdisVHNkd490Daily: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily/index.csv... failed: <urlopen error [Errno 101] Network is unreachable>",
+   "satellite noaacwNPPVIIRSkd490Daily: https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPVIIRSkd490Daily.csv?kd_490[(... failed: HTTP Error 404: Not Found"
+  ],
+  "satellite_source": null
  },
  "sites": {
   "gandy": {
@@ -35,13 +39,13 @@
    "class_index": 2,
    "confidence": "low",
    "tags": [
-    "Tide: falling"
+    "Tide: rising"
    ],
    "why": [
     "Typical for Fair this time of year"
    ],
    "trend_24h": "holding",
-   "kd490": 0.676,
+   "kd490": 0.675,
    "stirring_percentile": 88
   },
   "johnspass": {
@@ -51,14 +55,14 @@
    "class_index": 0,
    "confidence": "low",
    "tags": [
-    "Tide: falling"
+    "Tide: rising"
    ],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.60)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.58)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.349,
+   "kd490": 1.319,
    "stirring_percentile": 88
   },
   "desotogulf": {
@@ -70,10 +74,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.42)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.39)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.56,
+   "kd490": 1.522,
    "stirring_percentile": 88
   },
   "desotobay": {
@@ -85,10 +89,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.42)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.39)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.56,
+   "kd490": 1.522,
    "stirring_percentile": 88
   },
   "desotobeach": {
@@ -102,7 +106,7 @@
     "Typical for Murky this time of year"
    ],
    "trend_24h": "holding",
-   "kd490": 1.135,
+   "kd490": 1.137,
    "stirring_percentile": 88
   },
   "desotoflats": {
@@ -114,55 +118,52 @@
    "tags": [],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.26)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.25)"
    ],
    "trend_24h": "improving",
-   "kd490": 0.966,
+   "kd490": 0.952,
    "stirring_percentile": 88
   },
   "honeymoon": {
    "site_id": "honeymoon_north",
    "name": "Honeymoon Island north beach",
-   "class": "Muddy",
-   "class_index": 0,
+   "class": "Murky",
+   "class_index": 1,
    "confidence": "low",
    "tags": [],
    "why": [
-    "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.06)"
+    "Typical for Murky this time of year"
    ],
-   "trend_24h": "improving",
-   "kd490": 1.231,
+   "trend_24h": "holding",
+   "kd490": 1.177,
    "stirring_percentile": 88
   },
   "honeymoonbay": {
    "site_id": "honeymoon_bay_flats",
    "name": "Honeymoon Island bay flats",
-   "class": "Muddy",
-   "class_index": 0,
+   "class": "Murky",
+   "class_index": 1,
    "confidence": "low",
    "tags": [],
    "why": [
-    "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.06)"
+    "Typical for Murky this time of year"
    ],
-   "trend_24h": "improving",
-   "kd490": 1.231,
+   "trend_24h": "holding",
+   "kd490": 1.177,
    "stirring_percentile": 88
   },
   "honeymoonsouth": {
    "site_id": "honeymoon_south",
    "name": "Honeymoon Island south side",
-   "class": "Muddy",
-   "class_index": 0,
+   "class": "Murky",
+   "class_index": 1,
    "confidence": "low",
    "tags": [],
    "why": [
-    "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.06)"
+    "Typical for Murky this time of year"
    ],
-   "trend_24h": "improving",
-   "kd490": 1.231,
+   "trend_24h": "holding",
+   "kd490": 1.177,
    "stirring_percentile": 88
   }
  }
