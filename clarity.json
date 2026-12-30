@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-30T06:45:27Z",
- "as_of_utc": "2026-12-30T06:00:00Z",
+ "updated_utc": "2026-12-30T17:08:00Z",
+ "as_of_utc": "2026-12-30T17:00:00Z",
  "model_version": "0.1",
  "status": "PROVISIONAL: thresholds and class cut-offs are uncalibrated against fishing-spot observations",
  "data": {
   "buoy_ok": true,
-  "buoy_latest_utc": "2026-12-30T06:00:00Z",
+  "buoy_latest_utc": "2026-12-30T15:00:00Z",
   "weather_ok": true,
   "satellite_ok": false,
   "satellite_latest": null,
@@ -25,7 +25,7 @@
     "Typical for Muddy this time of year"
    ],
    "trend_24h": "holding",
-   "kd490": 1.304,
+   "kd490": 1.303,
    "stirring_percentile": 85
   },
   "skyway": {
@@ -55,10 +55,10 @@
    ],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.50)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.48)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.218,
+   "kd490": 1.192,
    "stirring_percentile": 85
   },
   "desotogulf": {
@@ -102,7 +102,7 @@
     "Typical for Murky this time of year"
    ],
    "trend_24h": "holding",
-   "kd490": 1.14,
+   "kd490": 1.142,
    "stirring_percentile": 85
   },
   "desotoflats": {
@@ -114,10 +114,10 @@
    "tags": [],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.23)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.24)"
    ],
    "trend_24h": "improving",
-   "kd490": 0.937,
+   "kd490": 0.944,
    "stirring_percentile": 85
   },
   "honeymoon": {
@@ -130,8 +130,8 @@
    "why": [
     "Typical for Murky this time of year"
    ],
-   "trend_24h": "holding",
-   "kd490": 1.196,
+   "trend_24h": "improving",
+   "kd490": 1.211,
    "stirring_percentile": 85
   },
   "honeymoonbay": {
@@ -144,8 +144,8 @@
    "why": [
     "Typical for Murky this time of year"
    ],
-   "trend_24h": "holding",
-   "kd490": 1.196,
+   "trend_24h": "improving",
+   "kd490": 1.211,
    "stirring_percentile": 85
   },
   "honeymoonsouth": {
@@ -158,8 +158,8 @@
    "why": [
     "Typical for Murky this time of year"
    ],
-   "trend_24h": "holding",
-   "kd490": 1.196,
+   "trend_24h": "improving",
+   "kd490": 1.211,
    "stirring_percentile": 85
   }
  }
