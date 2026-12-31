@@ -1,18 +1,18 @@
 {
- "updated_utc": "2026-12-31T17:19:47Z",
- "as_of_utc": "2026-12-31T17:00:00Z",
+ "updated_utc": "2026-12-31T23:44:39Z",
+ "as_of_utc": "2026-12-31T23:00:00Z",
  "model_version": "0.1",
  "status": "PROVISIONAL: thresholds and class cut-offs are uncalibrated against fishing-spot observations",
  "data": {
   "buoy_ok": true,
-  "buoy_latest_utc": "2026-12-31T17:00:00Z",
+  "buoy_latest_utc": "2026-12-31T23:00:00Z",
   "weather_ok": true,
   "satellite_ok": false,
   "satellite_latest": null,
   "marine_forecast_ok": true,
   "errors": [
-   "satellite nesdisVHNkd490Daily_Lon0360: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily_Lon0360/index.c... failed: HTTP Error 403: ",
-   "satellite nesdisVHNkd490Daily: https://coastwatch.pfeg.noaa.gov/erddap/info/nesdisVHNkd490Daily/index.csv... failed: HTTP Error 403: ",
+   "satellite nesdisVHNkd490Daily_Lon0360: https://coastwatch.pfeg.noaa.gov/erddap/griddap/nesdisVHNkd490Daily_Lon0360.csv?... failed: HTTP Error 404: ",
+   "satellite nesdisVHNkd490Daily: https://coastwatch.pfeg.noaa.gov/erddap/griddap/nesdisVHNkd490Daily.csv?kd_490[(... failed: HTTP Error 503: Unknown Reason",
    "satellite noaacwNPPVIIRSkd490Daily: https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPVIIRSkd490Daily.csv?kd_490[(... failed: HTTP Error 404: Not Found"
   ],
   "satellite_source": null
@@ -39,7 +39,7 @@
    "class_index": 2,
    "confidence": "low",
    "tags": [
-    "Tide: rising"
+    "Tide: falling"
    ],
    "why": [
     "Typical for Fair this time of year"
@@ -55,14 +55,14 @@
    "class_index": 1,
    "confidence": "low",
    "tags": [
-    "Tide: rising"
+    "Tide: falling"
    ],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.47)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.46)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.184,
+   "kd490": 1.166,
    "stirring_percentile": 85
   },
   "desotogulf": {
@@ -74,10 +74,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.35)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.34)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.479,
+   "kd490": 1.464,
    "stirring_percentile": 85
   },
   "desotobay": {
@@ -89,10 +89,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.35)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.34)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.479,
+   "kd490": 1.464,
    "stirring_percentile": 85
   },
   "desotobeach": {
@@ -106,7 +106,7 @@
     "Typical for Murky this time of year"
    ],
    "trend_24h": "holding",
-   "kd490": 1.145,
+   "kd490": 1.146,
    "stirring_percentile": 85
   },
   "desotoflats": {
@@ -118,10 +118,10 @@
    "tags": [],
    "why": [
     "Typical for Fair this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.25)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.23)"
    ],
    "trend_24h": "improving",
-   "kd490": 0.952,
+   "kd490": 0.941,
    "stirring_percentile": 85
   },
   "honeymoon": {
@@ -133,10 +133,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.06)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.07)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.236,
+   "kd490": 1.254,
    "stirring_percentile": 85
   },
   "honeymoonbay": {
@@ -148,10 +148,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.06)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.07)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.236,
+   "kd490": 1.254,
    "stirring_percentile": 85
   },
   "honeymoonsouth": {
@@ -163,10 +163,10 @@
    "tags": [],
    "why": [
     "Typical for Murky this time of year",
-    "Recent waves/wind/rain push it murkier (log Kd +0.06)"
+    "Recent waves/wind/rain push it murkier (log Kd +0.07)"
    ],
    "trend_24h": "improving",
-   "kd490": 1.236,
+   "kd490": 1.254,
    "stirring_percentile": 85
   }
  }
